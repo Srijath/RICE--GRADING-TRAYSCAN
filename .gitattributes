@@ -1,0 +1,5 @@
+# Keep every file byte-for-byte the same on Windows, macOS and Linux.
+# The tests compare output files exactly, and the photos are raw bytes.
+* text=auto eol=lf
+*.ppm binary
+*.jpg binary
